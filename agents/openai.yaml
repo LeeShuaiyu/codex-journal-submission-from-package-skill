@@ -1,0 +1,4 @@
+interface:
+  display_name: "Journal Submission From Package"
+  short_description: "Turn manuscript packages into ready journal submissions"
+  default_prompt: "Use $journal-submission-from-package to prepare a journal submission from an existing manuscript PDF and source zip, stopping before final submit."
